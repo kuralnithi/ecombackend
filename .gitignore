@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+venv/
+*.egg-info/
+*.egg
+.env
+*.db
+*.sqlite3
+node_modules/
+.vite/
+dist/
